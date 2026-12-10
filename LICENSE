@@ -1,0 +1,62 @@
+FROGCAST Weather Widget License
+
+Copyright (c) 2026 QUOS Group SAS - FROGCAST
+11 avenue Paul Verlaine, 38100 Grenoble, France - contact@frogcast.com
+
+"Software" means the files of this repository (the FROGCAST weather widget and its proxy),
+except the third-party components listed at the end of this file.
+
+1. Permission
+
+QUOS Group grants anyone obtaining a copy of the Software a free, worldwide, non-exclusive
+permission to use, copy, host, integrate into any website or application (commercial or not),
+and modify the Software, in order to display forecasts from the FROGCAST API.
+
+2. Conditions
+
+This permission is granted on the following conditions:
+
+a) Forecast data. The forecasts displayed by the Software come from the FROGCAST API. Access to
+   and use of that data require a valid widget token and are governed by the FROGCAST Terms of
+   Service in force, available on https://frogcast.com (link "Terms of service" at the bottom of
+   the site). By using the Software with the FROGCAST API, you accept those Terms.
+
+b) Attribution. The "Powered by FROGCAST API" mention and the FROGCAST logo shown by the widget
+   must remain visible and must not be hidden, altered or made misleading.
+
+c) Fair use of the API. The Software must not be used, as is or modified, to get around the
+   FROGCAST Terms of Service, the limits of a widget token or the proxy, or to collect, store or
+   resell FROGCAST data outside the display of the widget.
+
+d) Notice. This license, or a link to it, must be kept in every copy or substantial portion of
+   the Software, including modified versions.
+
+3. Trademarks
+
+FROGCAST is a registered trademark of QUOS Group. This license does not grant any right to the
+FROGCAST name or logo, except to show them in the widget as described in 2.b).
+
+4. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. WEATHER FORECASTS ARE ESTIMATES. IN NO EVENT SHALL QUOS GROUP BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, TO THE EXTENT
+PERMITTED BY APPLICABLE LAW.
+
+5. Termination and changes
+
+The permission ends automatically for anyone who does not meet the conditions above. QUOS Group
+may publish new versions of this license; each version of the Software stays available under
+the license it was published with.
+
+6. Governing law
+
+This license is governed by French law.
+
+Third-party components
+
+- Montserrat font (frontend/fonts/): Copyright 2024 The Montserrat.Git Project Authors,
+  licensed under the SIL Open Font License 1.1 - see frontend/fonts/OFL.txt.
+- Geocoding services called by the widget: OpenStreetMap Nominatim (data (c) OpenStreetMap
+  contributors, ODbL) and BigDataCloud, each under its own terms of use.
