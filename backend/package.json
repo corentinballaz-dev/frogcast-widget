@@ -1,17 +1,20 @@
 {
-  "name": "cors-proxy",
+  "name": "frogcast-widget-proxy",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Proxy between the Frogcast weather widget and the Frogcast widget API",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN ../LICENSE",
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^17.4.0",
     "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

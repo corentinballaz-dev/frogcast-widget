@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# secrets: never commit them
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
